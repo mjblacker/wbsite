@@ -1,0 +1,21 @@
+# Archives (export bundles of files already in the repo, e.g. concepts/assets.zip)
+*.zip
+
+# OS / filesystem cruft
+.DS_Store
+Thumbs.db
+desktop.ini
+*:Zone.Identifier
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*~
+
+# Claude Code local settings
+.claude/settings.local.json
+
+# Secrets
+.env
+.env.*

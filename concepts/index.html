@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Williams &amp; Burns | Website Concepts</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&family=Fraunces:ital,opsz,wght@1,9..144,400&family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,700&family=Schibsted+Grotesk:wght@800&display=swap" rel="stylesheet">
+<link rel="icon" href="assets/wb-mark.svg" type="image/svg+xml">
+<style>
+:root{--bg:#f3f4f6;--ink:#11141c;--muted:#5f6675;--line:#dde0e6;--red:#d7192a;--blue:#1f4e9c}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font-family:"Archivo",system-ui,sans-serif;line-height:1.55;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1440px;margin:0 auto;padding:0 32px}
+header{padding:56px 0 48px;display:flex;justify-content:space-between;align-items:end;gap:32px;flex-wrap:wrap;border-bottom:1px solid var(--line)}
+header .l{display:flex;gap:20px;align-items:center}
+header img{width:96px}
+header small{display:block;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
+h1{font-size:clamp(32px,4vw,52px);font-weight:800;font-variation-settings:"wdth" 115;letter-spacing:-.025em;line-height:1}
+header p{max-width:460px;color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;padding:48px 0 32px}
+.c{display:flex;flex-direction:column;text-decoration:none;color:inherit;background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 0 0 1px var(--line);transition:transform .25s,box-shadow .25s}
+.c:hover{transform:translateY(-6px);box-shadow:0 0 0 1px var(--line),0 28px 50px rgba(17,20,28,.12)}
+.c .shot{aspect-ratio:16/10;overflow:hidden;background:#e7e9ee;border-bottom:1px solid var(--line)}
+.c .shot img{width:100%;height:100%;object-fit:cover;object-position:top;display:block;transition:transform 1.2s}
+.c:hover .shot img{transform:scale(1.03)}
+.c .b{padding:22px 22px 24px;display:flex;flex-direction:column;gap:14px;flex:1}
+.c .k{display:flex;justify-content:space-between;align-items:center;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.c .k b{width:30px;height:30px;border-radius:50%;background:var(--ink);color:#fff;display:grid;place-items:center;letter-spacing:0}
+.c h2{font-size:30px;line-height:1;letter-spacing:-.02em}
+.a h2{font-family:"Archivo";font-weight:800;font-variation-settings:"wdth" 120}
+.bb h2{font-family:"Fraunces",serif;font-style:italic;font-weight:400}
+.cc h2{font-family:"Bricolage Grotesque";font-variation-settings:"opsz" 96,"wdth" 85;font-weight:700}
+.dd h2{font-family:"Schibsted Grotesk";font-weight:800;letter-spacing:-.03em}
+.c p{color:var(--muted);font-size:15px}
+.c dl{display:grid;grid-template-columns:auto 1fr;gap:8px 16px;font-size:14px;margin-top:auto;padding-top:16px;border-top:1px solid var(--line)}
+.c dt{color:var(--muted)}
+.sw{display:flex;gap:6px}
+.sw i{width:18px;height:18px;border-radius:50%;box-shadow:0 0 0 1px rgba(0,0,0,.1)}
+.c .go{font-weight:600;font-size:15px;display:flex;justify-content:space-between;padding-top:14px}
+.notes{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;padding:40px 0 64px;border-top:1px solid var(--line)}
+.notes h3{font-size:15px;font-weight:700;margin-bottom:8px}
+.notes p,.notes li{color:var(--muted);font-size:15px}
+.notes ul{padding-left:18px;display:grid;gap:4px}
+@media (max-width:1240px){.grid{grid-template-columns:1fr 1fr}}
+@media (max-width:1000px){.notes{grid-template-columns:1fr}}
+@media (max-width:700px){.grid{grid-template-columns:1fr}}
+@media (max-width:640px){.wrap{padding:0 16px}header{padding:40px 0 32px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="l">
+      <img src="assets/wb-logo.svg" alt="Williams &amp; Burns Contracting logo">
+      <div><small>Website upgrade · Design concepts</small><h1>Four directions</h1></div>
+    </div>
+    <p>Same content, four looks. Switch using the bar at the bottom, or press A, B, C or D.</p>
+  </header>
+
+  <div class="grid">
+    <a class="c a" href="concept-a.html">
+      <div class="shot"><img src="assets/thumbs/concept-a.jpg" alt="Concept A preview"></div>
+      <div class="b">
+        <div class="k"><span>Concept</span><b>A</b></div>
+        <h2>Schedule</h2>
+        <p>Laid out like an engineering drawing sheet: hairline grids, title blocks, numbered scope of works and a filterable project schedule with values and builders. It speaks the language of tender assessors and builders.</p>
+        <dl>
+          <dt>Type</dt><dd>Archivo Expanded + IBM Plex Mono</dd>
+          <dt>Palette</dt><dd><span class="sw"><i style="background:#0f1b33"></i><i style="background:#d7192a"></i><i style="background:#f5f6f8"></i></span></dd>
+          <dt>Best for</dt><dd>Tender credibility, capability statements</dd>
+        </dl>
+        <div class="go"><span>Open concept</span><span>→</span></div>
+      </div>
+    </a>
+    <a class="c bb" href="concept-b.html">
+      <div class="shot"><img src="assets/thumbs/concept-b.jpg" alt="Concept B preview"></div>
+      <div class="b">
+        <div class="k"><span>Concept</span><b>B</b></div>
+        <h2>Gippsland Made</h2>
+        <p>Warm and editorial, like a magazine: a soft serif, paper tones and hi-vis orange taken from the team's uniforms. It leads with the local, family-owned story, with a feature article on the Penguin Parade project.</p>
+        <dl>
+          <dt>Type</dt><dd>Fraunces + Instrument Sans</dd>
+          <dt>Palette</dt><dd><span class="sw"><i style="background:#15223f"></i><i style="background:#d4521c"></i><i style="background:#f4efe6"></i></span></dd>
+          <dt>Best for</dt><dd>Community trust, residential &amp; local SEO</dd>
+        </dl>
+        <div class="go"><span>Open concept</span><span>→</span></div>
+      </div>
+    </a>
+    <a class="c cc" href="concept-c.html">
+      <div class="shot"><img src="assets/thumbs/concept-c.jpg" alt="Concept C preview"></div>
+      <div class="b">
+        <div class="k"><span>Concept</span><b>C</b></div>
+        <h2>Airflow</h2>
+        <p>Bold and modern, with animated airflow lines drawn from the logo's arrows. The hero sends visitors straight to one of three paths: tender, maintenance or breakdown. Below that are a services bento grid, a project carousel and maintenance plan cards.</p>
+        <dl>
+          <dt>Type</dt><dd>Bricolage Grotesque + Figtree</dd>
+          <dt>Palette</dt><dd><span class="sw"><i style="background:#06122b"></i><i style="background:#2459d6"></i><i style="background:#e5252f"></i></span></dd>
+          <dt>Best for</dt><dd>Maintenance leads, service conversions</dd>
+        </dl>
+        <div class="go"><span>Open concept</span><span>→</span></div>
+      </div>
+    </a>
+    <a class="c dd" href="concept-d.html">
+      <div class="shot"><img src="assets/thumbs/concept-d.jpg" alt="Concept D preview"></div>
+      <div class="b">
+        <div class="k"><span>Concept</span><b>D</b></div>
+        <h2>Blue Sky</h2>
+        <p>Bright and photo-led. The hero asks what you need and routes builders, facility managers and homeowners to their own content. Maintenance plans are a side-by-side comparison table.</p>
+        <dl>
+          <dt>Type</dt><dd>Schibsted Grotesk + Manrope</dd>
+          <dt>Palette</dt><dd><span class="sw"><i style="background:#0a2540"></i><i style="background:#0b5cad"></i><i style="background:#e9f3fc"></i><i style="background:#d7192a"></i></span></dd>
+          <dt>Best for</dt><dd>Mixed audiences, residential &amp; small business leads</dd>
+        </dl>
+        <div class="go"><span>Open concept</span><span>→</span></div>
+      </div>
+    </a>
+  </div>
+
+  <div class="notes">
+    <div><h3>In every concept</h3><ul><li>Enquiry paths for tender, maintenance, breakdown and residential</li><li>Project values and sectors for tender submissions</li><li>Works on desktop and mobile</li></ul></div>
+    <div><h3>Local SEO</h3><p>Each service area links to its own future location page, such as <em>/air-conditioning-wonthaggi/</em>.</p></div>
+    <div><h3>To confirm</h3><p>A master logo file, and the wording of the maintenance plans.</p></div>
+  </div>
+</div>
+<script src="switcher.js"></script>
+</body>
+</html>
