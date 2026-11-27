@@ -3,528 +3,668 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Williams &amp; Burns | Heating, Cooling &amp; Ventilation, Gippsland</title>
-<meta name="description" content="Family-owned mechanical services and air conditioning contractor in Archies Creek, keeping Gippsland's hospitals, schools, businesses and homes comfortable since 1990.">
+<title>Williams &amp; Burns Contracting | Mechanical Services &amp; HVAC, Gippsland</title>
+<meta name="description" content="Commercial HVAC and mechanical services contractor based in Archies Creek, servicing Gippsland and Melbourne since 1990. Design, installation, commissioning and planned maintenance.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,300..800,0..100;1,9..144,300..800,0..100&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..900&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="icon" href="assets/wb-mark.svg" type="image/svg+xml">
 <style>
 :root{
-  --paper:#f4efe6; --paper-2:#ebe4d7; --ink:#15223f; --ink-2:#2e3b57; --muted:#6c6a63;
-  --rust:#d4521c; --red:#c8202b; --line:#d6ccb9;
-  --serif:"Fraunces",Georgia,serif; --sans:"Instrument Sans",system-ui,sans-serif;
+  --ink:#0f1b33; --navy:#173a7a; --blue:#1f4e9c; --red:#d7192a;
+  --paper:#f5f6f8; --white:#fff; --line:#d6dbe4; --line-strong:#b9c1cf; --muted:#5b6578;
+  --mono:"IBM Plex Mono",ui-monospace,monospace;
+  --sans:"Archivo",system-ui,sans-serif;
+  --wrap:1280px;
 }
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
-body{background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
+body{font-family:var(--sans);font-variation-settings:"wdth" 100;color:var(--ink);background:var(--paper);line-height:1.55;-webkit-font-smoothing:antialiased}
 img{display:block;max-width:100%}
 a{color:inherit}
-.wrap{max-width:1320px;margin:0 auto;padding:0 40px}
-.serif{font-family:var(--serif)}
-.kicker{font-family:var(--sans);font-size:12.5px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--rust)}
-h1,h2,h3{font-family:var(--serif);font-weight:400;font-variation-settings:"SOFT" 50,"opsz" 144;letter-spacing:-.02em;line-height:1.02}
-h1 em,h2 em,h3 em{font-style:italic;font-variation-settings:"SOFT" 100,"opsz" 144;color:var(--rust)}
-.link{display:inline-flex;gap:10px;align-items:center;font-weight:600;font-size:15px;text-decoration:none;border-bottom:1px solid currentColor;padding-bottom:3px;transition:gap .2s}
-.link:hover{gap:16px}
-.pill{display:inline-flex;align-items:center;gap:10px;padding:15px 26px;border-radius:999px;background:var(--ink);color:var(--paper);text-decoration:none;font-weight:600;font-size:15px;transition:background .2s}
-.pill:hover{background:var(--rust)}
-.pill.ghost{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--ink)}
-.pill.ghost:hover{background:var(--ink);color:var(--paper)}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 32px}
+.mono{font-family:var(--mono);font-size:12px;letter-spacing:.06em;text-transform:uppercase}
+.x{font-variation-settings:"wdth" 125}
+.btn{display:inline-flex;align-items:center;gap:12px;font-family:var(--mono);font-size:13px;font-weight:500;letter-spacing:.04em;text-transform:uppercase;text-decoration:none;padding:16px 22px;border:1px solid var(--ink);transition:.2s}
+.btn-solid{background:var(--ink);color:#fff}
+.btn-solid:hover{background:var(--red);border-color:var(--red)}
+.btn-line:hover{background:var(--ink);color:#fff}
+.btn svg{width:16px;height:16px}
 
-/* masthead */
-.mast{border-bottom:1px solid var(--line)}
-.mast .wrap{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;height:104px}
-.mast nav{display:flex;gap:30px;font-size:15px;font-weight:500}
-.mast nav a{text-decoration:none}
-.mast nav a:hover{color:var(--rust)}
-.mast .logo img{height:76px}
-.mast .right{display:flex;justify-content:flex-end;align-items:center;gap:26px}
-.mast .right a.tel{text-decoration:none;font-family:var(--serif);font-size:20px;font-variation-settings:"opsz" 30}
-.dateline{display:flex;justify-content:space-between;font-size:12.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);padding:12px 0;border-bottom:1px solid var(--ink)}
+/* utility + header */
+.util{background:var(--ink);color:#c9d2e3}
+.util .wrap{display:flex;justify-content:space-between;align-items:center;height:38px;gap:24px}
+.util a{text-decoration:none}.util a:hover{color:#fff}
+.util .r{display:flex;gap:28px}
+header.main{background:var(--white);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:50}
+header.main .wrap{display:flex;align-items:center;justify-content:space-between;height:84px}
+.brand{display:flex;align-items:center;gap:14px;text-decoration:none}
+.brand img{height:58px;width:auto}
+.brand span{display:flex;flex-direction:column;line-height:1.05}
+.brand strong{font-size:19px;font-weight:800;font-variation-settings:"wdth" 118;letter-spacing:-.01em}
+.brand em{font-style:normal;font-family:var(--mono);font-size:10.5px;letter-spacing:.14em;color:var(--muted);text-transform:uppercase;margin-top:4px}
+nav.primary{display:flex;gap:34px;align-items:center}
+nav.primary a{text-decoration:none;font-size:15px;font-weight:500;position:relative}
+nav.primary a:not(.btn)::after{content:"";position:absolute;left:0;right:100%;bottom:-6px;height:2px;background:var(--red);transition:right .25s}
+nav.primary a:not(.btn):hover::after{right:0}
+nav.primary .btn{padding:12px 18px}
 
 /* hero */
-.hero{padding:72px 0 0}
-.hero h1{font-size:clamp(46px,7.4vw,118px);max-width:1180px}
-.hero-grid{display:grid;grid-template-columns:2.2fr 1fr;gap:48px;margin-top:56px;align-items:end}
-.hero-img{position:relative}
-.hero-img img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:4px}
-.cap{display:flex;gap:16px;font-size:13.5px;color:var(--muted);padding-top:14px}
-.cap b{color:var(--ink);font-weight:600}
-.hero-side p{font-size:19px;color:var(--ink-2);margin-bottom:32px}
-.hero-side p:first-letter{font-family:var(--serif);float:left;font-size:76px;line-height:.8;padding:8px 10px 0 0;color:var(--rust)}
-.hero-side .acts{display:flex;flex-direction:column;gap:12px;align-items:flex-start}
-.badge{position:absolute;top:-44px;right:-28px;width:150px;height:150px;border-radius:50%;background:var(--rust);color:#fff;display:grid;place-items:center;text-align:center;transform:rotate(8deg);box-shadow:0 12px 30px rgba(212,82,28,.35)}
-.badge span{font-family:var(--serif);font-size:15px;line-height:1.1;font-style:italic}
-.badge strong{display:block;font-family:var(--serif);font-size:46px;font-style:normal;font-weight:500;line-height:1}
+.hero{position:relative;background:var(--white);border-bottom:1px solid var(--line);overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:64px 64px;opacity:.45;mask-image:linear-gradient(90deg,#000 0,transparent 60%)}
+.hero .wrap{position:relative;display:grid;grid-template-columns:1.05fr 1fr;gap:56px;padding-top:72px;padding-bottom:72px;align-items:center}
+.sheet{display:flex;gap:18px;align-items:center;color:var(--muted);margin-bottom:28px}
+.sheet i{flex:0 0 48px;height:1px;background:var(--red)}
+h1{font-size:clamp(40px,5.4vw,78px);line-height:.98;font-weight:800;font-variation-settings:"wdth" 118;letter-spacing:-.025em}
+h1 .red{color:var(--red)}
+.lede{font-size:19px;color:#334058;max-width:540px;margin:28px 0 36px}
+.cta-row{display:flex;gap:14px;flex-wrap:wrap}
+.hero figure{position:relative}
+.hero figure img{width:100%;aspect-ratio:5/4;object-fit:cover}
+.ticks span{position:absolute;width:22px;height:22px;border:2px solid var(--ink)}
+.ticks span:nth-child(1){top:-10px;left:-10px;border-right:0;border-bottom:0}
+.ticks span:nth-child(2){top:-10px;right:-10px;border-left:0;border-bottom:0}
+.ticks span:nth-child(3){bottom:-10px;left:-10px;border-right:0;border-top:0}
+.ticks span:nth-child(4){bottom:-10px;right:-10px;border-left:0;border-top:0}
+.dim{display:flex;align-items:center;gap:12px;margin-top:20px;color:var(--muted)}
+.dim::before,.dim::after{content:"";flex:1;height:1px;background:var(--line-strong)}
+.tag{position:absolute;left:24px;bottom:24px;background:var(--white);padding:14px 18px;max-width:300px}
+.tag b{display:block;font-size:15px;font-weight:700}
+.tag small{font-family:var(--mono);font-size:11.5px;color:var(--muted);letter-spacing:.03em}
 
-/* builders marquee */
-.marquee{margin-top:96px;border-top:1px solid var(--ink);border-bottom:1px solid var(--ink);overflow:hidden;padding:22px 0;background:var(--paper-2)}
-.marquee .t{display:flex;gap:56px;white-space:nowrap;width:max-content;animation:mq 50s linear infinite;font-family:var(--serif);font-size:26px;font-style:italic;font-variation-settings:"opsz" 60;color:var(--ink-2)}
-.marquee .t span::after{content:"✦";font-style:normal;font-size:14px;color:var(--rust);margin-left:56px;vertical-align:middle}
-.marquee .lbl{font-style:normal;font-family:var(--sans);font-size:12.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);align-self:center}
-.marquee .lbl::after{display:none}
-@keyframes mq{to{transform:translateX(-50%)}}
+/* title block */
+.titleblock{display:grid;grid-template-columns:repeat(5,1fr);border:1px solid var(--ink);background:var(--white);margin-top:-1px}
+.titleblock div{padding:20px 22px;border-right:1px solid var(--ink)}
+.titleblock div:last-child{border-right:0}
+.titleblock .mono{color:var(--muted);font-size:10.5px;display:block;margin-bottom:8px}
+.titleblock strong{font-size:22px;font-weight:700;font-variation-settings:"wdth" 112;letter-spacing:-.01em;line-height:1.15;display:block}
 
-section{padding:128px 0}
-.head{display:flex;justify-content:space-between;align-items:end;gap:40px;margin-bottom:64px;flex-wrap:wrap}
-.head h2{font-size:clamp(38px,4.8vw,72px);max-width:820px;margin-top:16px}
-.head p{max-width:380px;color:var(--ink-2)}
+/* sections */
+section{padding:120px 0}
+.sec-head{display:grid;grid-template-columns:240px 1fr;gap:40px;margin-bottom:64px;align-items:start}
+.sec-head .mono{color:var(--red);padding-top:12px;border-top:2px solid var(--red)}
+h2{font-size:clamp(32px,3.8vw,54px);line-height:1.02;font-weight:750;font-variation-settings:"wdth" 115;letter-spacing:-.02em;max-width:860px}
+.sec-head p{font-size:18px;color:var(--muted);max-width:640px;margin-top:20px}
 
-/* services */
-.svc{display:grid;grid-template-columns:repeat(3,1fr);gap:40px}
-.svc article{display:flex;flex-direction:column}
-.svc .num{font-family:var(--serif);font-style:italic;font-size:22px;color:var(--rust);padding-bottom:14px;border-bottom:1px solid var(--ink);margin-bottom:22px;display:flex;justify-content:space-between}
-.svc .num small{font-family:var(--sans);font-style:normal;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);align-self:end}
-.svc img{aspect-ratio:4/3;object-fit:cover;border-radius:4px;margin-bottom:24px;filter:saturate(.9)}
-.svc h3{font-size:34px;margin-bottom:12px}
-.svc p{color:var(--ink-2);margin-bottom:20px;flex:1}
-.svc ul{list-style:none;margin-bottom:24px;font-size:15px}
-.svc li{padding:8px 0;border-bottom:1px dotted var(--line)}
+/* scope rows */
+.scope{border-top:1px solid var(--ink)}
+.row{display:grid;grid-template-columns:80px 1.1fr 1.4fr 220px;gap:32px;padding:34px 0;border-bottom:1px solid var(--line-strong);align-items:start;position:relative;transition:background .25s}
+.row:hover{background:var(--white)}
+.row .n{font-family:var(--mono);font-size:14px;color:var(--red);padding-top:6px}
+.row h3{font-size:28px;font-weight:700;font-variation-settings:"wdth" 112;letter-spacing:-.015em;line-height:1.1}
+.row p{color:#3b475e}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips span{font-family:var(--mono);font-size:11px;letter-spacing:.03em;padding:5px 9px;border:1px solid var(--line-strong);color:var(--muted);text-transform:uppercase}
 
-/* feature story */
-.story{background:var(--ink);color:var(--paper)}
-.story .kicker{color:#ff8a57}
-.story-grid{display:grid;grid-template-columns:1.2fr 1fr;gap:72px;align-items:start}
-.story-img img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:4px}
-.story h2{font-size:clamp(40px,4.6vw,68px);margin:18px 0 32px}
-.story h2 em{color:#ff8a57}
-.story p{color:#c8cfdf;margin-bottom:18px}
-.facts{display:grid;grid-template-columns:repeat(3,1fr);margin:36px 0 0;border-top:1px solid rgba(244,239,230,.25)}
-.facts div{padding:18px 16px 0 0}
-.facts strong{display:block;font-family:var(--serif);font-size:38px;font-weight:400;line-height:1.05;color:#fff}
-.facts span{font-size:13px;color:#9aa5bd}
-.pull{grid-column:1/-1;text-align:center;padding:72px 0 8px;margin-top:40px;border-top:1px solid rgba(244,239,230,.25)}
-.pull blockquote{font-family:var(--serif);font-size:clamp(28px,3.2vw,46px);font-style:italic;font-weight:300;line-height:1.2;max-width:1020px;margin:0 auto;font-variation-settings:"SOFT" 100,"opsz" 100}
-.pull blockquote::before{content:"“";color:#ff8a57}
-.pull blockquote::after{content:"”";color:#ff8a57}
-.pull cite{display:block;margin-top:24px;font-style:normal;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:#9aa5bd}
+/* projects */
+.projects{background:var(--white);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.feature-grid{display:grid;grid-template-columns:1.6fr 1fr;grid-template-rows:auto auto;gap:24px;margin-bottom:96px}
+.card{position:relative;text-decoration:none;display:block;background:var(--paper)}
+.card img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.card .ph{overflow:hidden;aspect-ratio:16/10}
+.card:first-child{grid-row:span 2}
+.card{display:flex;flex-direction:column;min-width:0}.card:first-child .ph{aspect-ratio:auto;flex:1;min-height:320px}
+.card:hover img{transform:scale(1.04)}
+.card .meta{display:grid;grid-template-columns:1fr auto;gap:6px 24px;padding:20px 22px 22px}
+.card h3{font-size:22px;font-weight:700;font-variation-settings:"wdth" 110;letter-spacing:-.01em;line-height:1.15}
+.card .val{font-family:var(--mono);font-size:20px;font-weight:600;color:var(--red);text-align:right}
+.card .sub{grid-column:1/-1;font-family:var(--mono);font-size:12px;color:var(--muted);letter-spacing:.03em}
 
-/* selected work */
-.work{display:grid;grid-template-columns:repeat(12,1fr);gap:56px 32px}
-.work figure{margin:0}
-.work figure a{text-decoration:none;display:block}
-.work .ph{overflow:hidden;border-radius:4px}
-.work img{width:100%;height:100%;object-fit:cover;transition:transform .7s}
-.work figure:hover img{transform:scale(1.035)}
-.work figcaption{display:grid;grid-template-columns:auto 1fr auto;gap:4px 14px;padding-top:16px;align-items:baseline}
-.work figcaption i{font-family:var(--serif);color:var(--rust);font-size:15px}
-.work figcaption b{font-family:var(--serif);font-weight:400;font-size:24px;line-height:1.15}
-.work figcaption em{font-style:normal;font-size:13.5px;color:var(--muted);grid-column:2/-1}
-.work figcaption span{font-family:var(--serif);font-size:20px}
-.w1{grid-column:1/8}.w1 .ph{aspect-ratio:4/3}
-.w2{grid-column:8/13;margin-top:120px!important}.w2 .ph{aspect-ratio:4/5}
-.w3{grid-column:1/5}.w3 .ph{aspect-ratio:1/1}
-.w4{grid-column:5/13}.w4 .ph{aspect-ratio:16/9}
-.w5{grid-column:2/7}.w5 .ph{aspect-ratio:4/3}
-.w6{grid-column:7/12;margin-top:80px!important}.w6 .ph{aspect-ratio:4/3}
-.all{text-align:center;margin-top:72px}
-
-/* people */
-.people{position:relative;padding:0;background:var(--ink)}
-.people img{width:100%;height:min(70vh,640px);object-fit:cover;object-position:50% 35%}
-.people .over{padding:56px 0 60px;background:var(--ink);color:var(--paper)}
-.people h2{font-size:clamp(40px,5.4vw,84px);max-width:900px}
-.people h2 em{color:#ff9a6b}
-.people .row{display:flex;justify-content:space-between;align-items:center;gap:40px;flex-wrap:wrap}
-.people dl{display:flex;gap:48px}
-.people dt{font-family:var(--serif);font-size:54px;line-height:1}
-.people dd{font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:#c3cadb}
-.people-text{display:grid;grid-template-columns:1fr 1fr;gap:72px;padding:96px 0}
-.people-text p{font-size:19px;color:var(--ink-2)}
-.people-text .big{font-family:var(--serif);font-size:30px;line-height:1.3;color:var(--ink);font-variation-settings:"opsz" 60}
+.sched-top{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:20px;flex-wrap:wrap}
+.sched-top h3{font-size:26px;font-weight:700;font-variation-settings:"wdth" 112}
+.filters{display:flex;flex-wrap:wrap;gap:0;border:1px solid var(--ink)}
+.filters button{font-family:var(--mono);font-size:11.5px;letter-spacing:.05em;text-transform:uppercase;background:none;border:0;border-right:1px solid var(--ink);padding:10px 14px;cursor:pointer;color:var(--ink)}
+.filters button:last-child{border-right:0}
+.filters button[aria-pressed="true"]{background:var(--ink);color:#fff}
+table{width:100%;border-collapse:collapse;font-size:15px}
+thead th{font-family:var(--mono);font-size:11px;font-weight:500;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);text-align:left;padding:14px 12px;border-bottom:1px solid var(--ink);border-top:1px solid var(--ink)}
+tbody td{padding:16px 12px;border-bottom:1px solid var(--line)}
+tbody tr{transition:background .15s}
+tbody tr:hover{background:var(--paper)}
+td:first-child{font-weight:600}
+td.v,th.v{text-align:right;font-family:var(--mono);font-weight:500}
+td.s{font-family:var(--mono);font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:.04em}
+tr.hide,#sched.short tr.more{display:none}
+.more-btn{margin-top:24px}
 
 /* maintenance */
-.maint{background:var(--paper-2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-.mgrid{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:start}
-.toggle{display:inline-flex;padding:5px;border-radius:999px;background:var(--paper);box-shadow:inset 0 0 0 1px var(--line);margin:28px 0 30px}
-.toggle button{font:inherit;font-size:15px;font-weight:600;border:0;background:none;padding:11px 22px;border-radius:999px;cursor:pointer;color:var(--ink-2)}
-.toggle button[aria-pressed="true"]{background:var(--ink);color:var(--paper)}
-.plan-out h3{font-size:44px;margin-bottom:10px}
-.plan-out p{color:var(--ink-2);max-width:480px}
-.checks{list-style:none;columns:2;column-gap:32px;margin-top:8px}
-.checks li{break-inside:avoid;padding:20px 0;border-bottom:1px solid var(--line);display:flex;gap:16px;align-items:baseline;font-family:var(--serif);font-size:22px;font-variation-settings:"opsz" 40}
-.checks li i{font-style:normal;font-family:var(--sans);font-size:12px;color:var(--rust);font-weight:600;letter-spacing:.1em}
-.warn{margin-top:36px;padding:28px 32px;border-radius:4px;background:var(--ink);color:var(--paper);display:flex;justify-content:space-between;gap:24px;align-items:center;flex-wrap:wrap}
-.warn b{font-family:var(--serif);font-weight:400;font-size:24px}
-.warn a{color:#ff9a6b;font-weight:600;text-decoration:none;font-size:18px}
+.maint{background:var(--ink);color:#e7ecf5;position:relative;overflow:hidden}
+.maint::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px);background-size:64px 64px}
+.maint .wrap{position:relative}
+.maint .sec-head p{color:#9fb0cc}
+.maint .sec-head .mono{color:#ff5662;border-color:#ff5662}
+.plans{display:grid;grid-template-columns:repeat(3,1fr);border:1px solid rgba(255,255,255,.25)}
+.plan{padding:36px 32px 40px;border-right:1px solid rgba(255,255,255,.25);display:flex;flex-direction:column}
+.plan:last-child{border-right:0}
+.plan .freq{font-size:46px;font-weight:800;font-variation-settings:"wdth" 120;letter-spacing:-.02em;line-height:1}
+.plan .visits{font-family:var(--mono);font-size:12px;color:#ff5662;letter-spacing:.06em;text-transform:uppercase;margin:12px 0 22px}
+.plan p{color:#b8c4da;margin-bottom:26px}
+.plan ul{list-style:none;margin-top:auto;border-top:1px solid rgba(255,255,255,.18)}
+.plan li{padding:11px 0;border-bottom:1px solid rgba(255,255,255,.1);font-size:14.5px;display:flex;gap:12px;align-items:center}
+.plan li::before{content:"";width:8px;height:8px;border:1.5px solid #ff5662;transform:rotate(45deg);flex:none}
+.plan.hi{background:rgba(255,255,255,.05)}
+.breakdown{display:flex;justify-content:space-between;align-items:center;gap:24px;margin-top:40px;padding:28px 32px;background:var(--red);color:#fff;flex-wrap:wrap}
+.breakdown strong{font-size:24px;font-weight:700;font-variation-settings:"wdth" 112}
+.breakdown a{font-family:var(--mono);font-size:22px;font-weight:600;text-decoration:none;letter-spacing:.02em}
 
 /* testimonials */
-.tst{text-align:center}
-.tst .slides{display:grid;max-width:1040px;margin:40px auto 0}
-.tst .s{grid-area:1/1;opacity:0;transition:opacity .6s;pointer-events:none}
-.tst .s.on{opacity:1;pointer-events:auto}
-.tst blockquote{font-family:var(--serif);font-size:clamp(26px,3vw,42px);line-height:1.25;font-weight:300;font-variation-settings:"opsz" 100}
-.tst cite{display:block;font-style:normal;margin-top:30px;font-size:15px}
-.tst cite b{font-weight:600}
-.tst cite span{color:var(--muted)}
-.dots{display:flex;justify-content:center;gap:10px;margin-top:36px}
-.dots button{width:44px;height:3px;border:0;background:var(--line);cursor:pointer;padding:0}
-.dots button[aria-current="true"]{background:var(--rust)}
+.quotes{display:grid;grid-template-columns:1.4fr 1fr;gap:0;border-top:1px solid var(--ink);border-bottom:1px solid var(--ink)}
+.q{padding:48px 48px 48px 0}.q:first-child{display:flex;flex-direction:column;justify-content:center}
+.q + .q{padding:48px 0 48px 48px;border-left:1px solid var(--line-strong)}
+.q blockquote{font-size:28px;line-height:1.3;font-weight:500;font-variation-settings:"wdth" 104;letter-spacing:-.01em}
+.q.small blockquote{font-size:19px;line-height:1.45}
+.q blockquote::before{content:"“";display:block;font-size:84px;line-height:.6;color:var(--red);font-weight:800;margin-bottom:12px}
+.q cite{display:block;font-style:normal;margin-top:28px}
+.q cite b{display:block;font-weight:700}
+.q cite span{font-family:var(--mono);font-size:12px;color:var(--muted);letter-spacing:.04em;text-transform:uppercase}
+.q.stack{display:flex;flex-direction:column;gap:40px}
+.q.stack > div + div{border-top:1px solid var(--line);padding-top:40px}
+.awards{display:flex;gap:40px;flex-wrap:wrap;margin-top:40px;align-items:center}
+.awards .mono{color:var(--muted)}
+.awards div{display:flex;gap:16px;align-items:center}
+.awards img{height:64px}
+.awards b{font-size:15px;display:block}
+.awards small{font-family:var(--mono);font-size:11px;color:var(--muted);text-transform:uppercase;letter-spacing:.04em}
 
-/* where we work */
-.areas{border-top:1px solid var(--ink)}
-.regions{display:grid;grid-template-columns:repeat(3,1fr);gap:0 48px}
-.region{padding:32px 0;border-bottom:1px solid var(--line)}
-.region h3{font-size:30px;margin-bottom:16px}
-.region ul{list-style:none;display:flex;flex-wrap:wrap;gap:8px}
-.region a{display:inline-block;text-decoration:none;font-size:15px;padding:7px 14px;border-radius:999px;box-shadow:inset 0 0 0 1px var(--line);transition:.2s;background:var(--paper)}
-.region a:hover{background:var(--rust);color:#fff;box-shadow:none}
-.hq{display:flex;gap:16px;align-items:center;margin-top:48px;font-size:15px;color:var(--muted)}
-.hq img{width:56px}
+/* coverage */
+.coverage{background:var(--white);border-top:1px solid var(--line)}
+.cov{display:grid;grid-template-columns:2fr 1fr;gap:48px;align-items:start}
+.cov-map{position:relative;border:1px solid var(--ink);background:var(--paper);line-height:0}
+.cov-map svg{width:100%;height:auto;display:block}
+.towns{display:grid;border-top:1px solid var(--ink)}
+.towns a{display:grid;grid-template-columns:1fr auto 14px;gap:16px;align-items:center;padding:12px 4px;border-bottom:1px solid var(--line);text-decoration:none;transition:.2s}
+.towns a span{font-size:17px;font-weight:600;font-variation-settings:"wdth" 108}
+.towns a small{font-family:var(--mono);font-size:11px;color:var(--muted);letter-spacing:.04em;text-transform:uppercase}
+.towns a:hover{padding-left:12px;color:var(--red)}
+.towns a::after{content:"→";font-family:var(--mono);color:var(--red);opacity:0;transition:.2s}
+.towns a:hover::after{opacity:1}
+
+/* about/team */
+.team{margin:0 0 120px}
+.team img{width:100%;height:auto;aspect-ratio:1024/475;object-fit:cover}
+.team .facts{display:grid;grid-template-columns:repeat(4,1fr);border:1px solid var(--ink);border-top:0;background:var(--white)}
+.team .facts div{padding:22px 24px;border-right:1px solid var(--ink)}
+.team .facts div:last-child{border-right:0}
+.team .facts strong{font-size:40px;font-weight:800;font-variation-settings:"wdth" 120;display:block;line-height:1;margin-bottom:8px}
+.team .facts span{font-family:var(--mono);font-size:11.5px;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
 
 /* contact */
-.contact{background:var(--rust);color:#fff}
-.cgrid{display:grid;grid-template-columns:1fr 1fr;gap:80px}
-.contact h2{font-size:clamp(44px,5.6vw,88px)}
-.contact h2 em{color:var(--ink)}
-.contact .kicker{color:#fff;opacity:.8}
-.cdet{margin-top:40px;display:grid;gap:18px;font-size:18px}
-.cgrid>*{min-width:0}
-.cdet a{text-decoration:none;font-family:var(--serif);font-size:clamp(21px,2.3vw,30px);line-height:1.2;overflow-wrap:anywhere}
-.cdet a:hover{text-decoration:underline}
-form{background:var(--paper);color:var(--ink);border-radius:6px;padding:40px;display:grid;gap:18px}
-form .two{display:grid;grid-template-columns:1fr 1fr;gap:18px}
-label{display:block;font-size:13px;font-weight:600;margin-bottom:6px}
-input,select,textarea{width:100%;font:inherit;font-size:16px;padding:13px 16px;border-radius:4px;border:1px solid var(--line);background:#fff;color:var(--ink)}
-input:focus,select:focus,textarea:focus{outline:2px solid var(--ink);outline-offset:1px}
-textarea{min-height:120px;resize:vertical}
-form .pill{border:0;cursor:pointer;justify-self:start}
+.contact{background:var(--paper)}
+.ct{display:grid;grid-template-columns:1fr 1.2fr;gap:0 64px;border:1px solid var(--ink);background:var(--white)}
+.ct>*{min-width:0}
+.ct-l{padding:48px;border-right:1px solid var(--ink);display:flex;flex-direction:column;gap:28px;justify-content:space-between}
+.ct-l dd{overflow-wrap:anywhere}
+.ct-l dl{display:grid;gap:22px}
+.ct-l dt{font-family:var(--mono);font-size:11px;letter-spacing:.08em;color:var(--muted);text-transform:uppercase;margin-bottom:4px}
+.ct-l dd{font-size:20px;font-weight:600;font-variation-settings:"wdth" 108}
+.ct-l dd a{text-decoration:none}
+.ct-l dd a:hover{color:var(--red)}
+form{padding:48px 48px 48px 0;display:grid;grid-template-columns:1fr 1fr;gap:20px 24px}
+.f{display:flex;flex-direction:column;gap:8px}
+.f.full{grid-column:1/-1}
+label{font-family:var(--mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+input,select,textarea{font:inherit;font-size:16px;padding:12px 0;border:0;border-bottom:1px solid var(--line-strong);background:transparent;color:var(--ink);border-radius:0}
+input:focus,select:focus,textarea:focus{outline:none;border-bottom-color:var(--red)}
+textarea{min-height:110px;resize:vertical}
+.seg{display:flex;border:1px solid var(--ink)}
+.seg label{flex:1;text-align:center;padding:12px 6px;cursor:pointer;border-right:1px solid var(--ink);color:var(--ink);font-size:11px}
+.seg label:last-child{border-right:0}
+.seg input{display:none}
+.seg input:checked + span{color:#fff}
+.seg label:has(input:checked){background:var(--ink);color:#fff}
 
-footer{background:var(--ink);color:#b6bfd2;padding:88px 0 40px;font-size:15px}
-.fgrid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:40px}
-footer .sig{font-family:var(--serif);font-size:44px;line-height:1;color:var(--paper);font-weight:300}
-footer .sig em{color:#ff9a6b}
-footer h4{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:#fff;margin-bottom:18px;font-weight:600}
-footer ul{list-style:none;display:grid;gap:9px}
+footer{background:var(--ink);color:#9fb0cc;padding:72px 0 40px}
+.ft{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:40px}
+footer h4{font-family:var(--mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:#fff;font-weight:500;margin-bottom:18px}
+footer ul{list-style:none;display:grid;gap:10px}
 footer a{text-decoration:none}footer a:hover{color:#fff}
-.legal{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;margin-top:72px;padding-top:24px;border-top:1px solid rgba(255,255,255,.12);font-size:13px}
+footer .legal{display:flex;justify-content:space-between;border-top:1px solid rgba(255,255,255,.12);margin-top:56px;padding-top:24px;flex-wrap:wrap;gap:12px}
+footer .bigname{font-size:34px;font-weight:800;font-variation-settings:"wdth" 125;color:#fff;line-height:1;letter-spacing:-.02em}
 
 .mnav{display:none;position:relative}
-.mnav summary{list-style:none;cursor:pointer;font-weight:600;font-size:15px;padding:11px 20px;border-radius:999px;box-shadow:inset 0 0 0 1.5px var(--ink)}
+.mnav summary{list-style:none;cursor:pointer;font-family:var(--mono);font-size:12px;letter-spacing:.06em;text-transform:uppercase;padding:11px 14px;border:1px solid var(--ink)}
 .mnav summary::-webkit-details-marker{display:none}
-.mnav[open] summary{background:var(--ink);color:var(--paper)}
-.mnav div{position:absolute;right:0;top:calc(100% + 10px);background:var(--paper);border:1px solid var(--ink);border-radius:6px;min-width:230px;display:grid;z-index:60;box-shadow:0 18px 40px rgba(21,34,63,.18)}
-.mnav div a{padding:14px 20px;text-decoration:none;font-family:var(--serif);font-size:20px;border-bottom:1px solid var(--line)}
+.mnav[open] summary{background:var(--ink);color:#fff}
+.mnav div{position:absolute;right:0;top:calc(100% + 8px);background:#fff;border:1px solid var(--ink);min-width:220px;display:grid;z-index:60}
+.mnav div a{padding:14px 18px;text-decoration:none;font-weight:600;border-bottom:1px solid var(--line)}
 .mnav div a:last-child{border-bottom:0}
 @media (max-width:1080px){
-  .mast nav{display:none}
+  nav.primary a:not(.btn){display:none}
   .mnav{display:block}
-  .mast .right{gap:14px}
-  .mast .wrap{grid-template-columns:auto 1fr}
-  .hero-grid,.story-grid,.mgrid,.cgrid,.people-text{grid-template-columns:1fr;gap:48px}
-  .svc{grid-template-columns:1fr;gap:64px}
-  .regions{grid-template-columns:1fr 1fr}
-  .work{grid-template-columns:1fr 1fr;gap:40px 20px}
-  .work figure{grid-column:auto!important;margin-top:0!important}
-  .w1,.w4{grid-column:1/-1!important}
-  .fgrid{grid-template-columns:1fr 1fr}
-  .badge{right:12px;top:-60px;width:120px;height:120px}.badge strong{font-size:36px}
+  header.main .wrap{gap:10px}.brand{margin-right:auto}
+  form{padding-top:32px!important}
+  .hero .wrap,.cov,.ct{grid-template-columns:1fr}
+  .team .facts{grid-template-columns:1fr 1fr}.team .facts div:nth-child(2){border-right:0}.team .facts div:nth-child(-n+2){border-bottom:1px solid var(--ink)}
+  .team{margin-bottom:80px}
+  .titleblock{grid-template-columns:repeat(2,1fr)}
+  .titleblock div{border-bottom:1px solid var(--ink)}
+  .row{grid-template-columns:50px 1fr}
+  .row p,.row .chips{grid-column:2}
+  .sec-head{grid-template-columns:1fr;gap:20px}
+  .feature-grid{grid-template-columns:1fr}
+  .card:first-child{grid-row:auto}.card:first-child .ph{height:auto;aspect-ratio:16/10}
+  .plans{grid-template-columns:1fr}.plan{border-right:0;border-bottom:1px solid rgba(255,255,255,.25)}
+  .quotes{grid-template-columns:1fr}.q,.q+.q{padding:40px 0;border-left:0}.q+.q{border-top:1px solid var(--line-strong)}
+  .ct-l{border-right:0;border-bottom:1px solid var(--ink)}form{padding:0 32px 40px}
+  .ft{grid-template-columns:1fr 1fr}
+  .towns{grid-template-columns:1fr 1fr;column-gap:24px}
+  .tbl-wrap{overflow-x:auto}
+  table{min-width:720px}
 }
 @media (max-width:640px){
   .wrap{padding:0 16px}
-  .mast .wrap{height:84px}.mast .logo img{height:58px}
-  .mast .right .pill{display:none}
-  .dateline span:last-child{display:none}
-  section{padding:88px 0}
-  .regions,.work{grid-template-columns:1fr}
-  .checks{columns:1}
-  .people .over{padding:40px 0}
-  .mast .right a.tel{font-size:17px}
-  .people img{height:300px}
-  .people dl{gap:28px}.people dt{font-size:40px}
-  .facts{grid-template-columns:1fr 1fr}
-  form{padding:24px}form .two{grid-template-columns:1fr}
-  .fgrid{grid-template-columns:1fr}
-  .toggle button{padding:10px 14px}
+  .util .l,.util .r a + a{display:none}
+  .util .wrap{justify-content:flex-end}
+  .seg{display:grid;grid-template-columns:1fr 1fr}.seg label:nth-child(2){border-right:0}.seg label:nth-child(-n+2){border-bottom:1px solid var(--ink)}
+  .card .meta{padding:16px 16px 18px}
+  .breakdown a{font-size:19px}
+  nav.primary .btn{display:none}
+  section{padding:80px 0}
+  .titleblock{grid-template-columns:1fr}
+  .towns{grid-template-columns:1fr}
+  form{grid-template-columns:1fr;padding:0 20px 32px}
+  .ct-l{padding:32px 20px}
+  .brand em{display:none}
+  .brand img{height:46px}.brand strong{font-size:16px}
+  nav.primary .btn{padding:10px 12px;font-size:11px;white-space:nowrap}
+  .hero figure{margin:0 10px}
+  header.main .wrap{height:72px}
+  .ft{grid-template-columns:1fr}
 }
-@media (prefers-reduced-motion:reduce){.marquee .t{animation:none}}
 </style>
 </head>
 <body>
 
-<header class="mast">
+<div class="util mono">
   <div class="wrap">
-    <nav aria-label="Main">
-      <a href="#services">Services</a>
-      <a href="#work">Our work</a>
-      <a href="#people">About</a>
-      <a href="#areas">Areas</a>
+    <span class="l">Mechanical services contractor · Gippsland &amp; Melbourne · Est. 1990</span>
+    <div class="r"><a href="tel:0356787463">(03) 5678 7463</a><a href="mailto:info@williamsandburns.com.au">info@williamsandburns.com.au</a></div>
+  </div>
+</div>
+
+<header class="main">
+  <div class="wrap">
+    <a class="brand" href="#top">
+      <img src="assets/wb-logo.svg" alt="Williams &amp; Burns Contracting logo">
+      <span><strong>Williams &amp; Burns</strong><em>Mechanical · HVAC · Maintenance</em></span>
+    </a>
+    <nav class="primary" aria-label="Main">
+      <a href="#capability">Capability</a>
+      <a href="#projects">Projects</a>
+      <a href="#maintenance">Maintenance</a>
+      <a href="#about">About</a>
+      <a class="btn btn-solid" href="#contact">Request a quote</a>
     </nav>
-    <a class="logo" href="#top"><img src="assets/wb-logo.svg" alt="Williams &amp; Burns Contracting"></a>
-    <div class="right">
-      <a class="tel" href="tel:0356787463">(03) 5678 7463</a>
-      <a class="pill" href="#contact">Get a quote</a>
-      <details class="mnav"><summary>Menu</summary><div><a href="#services">Services</a><a href="#work">Our work</a><a href="#people">About</a><a href="#maintenance">Maintenance</a><a href="#areas">Areas</a><a href="#contact">Get a quote</a></div></details>
-    </div>
+    <details class="mnav"><summary>Menu</summary><div><a href="#capability">Capability</a><a href="#projects">Projects</a><a href="#maintenance">Maintenance</a><a href="#about">About</a><a href="#areas">Service area</a><a href="#contact">Request a quote</a></div></details>
   </div>
 </header>
 
 <main id="top">
-<div class="wrap">
-  <div class="dateline"><span>Archies Creek, Victoria · Est. 1990</span><span>Heating · Cooling · Ventilation · Maintenance</span></div>
-</div>
-
-<section class="hero" style="padding-bottom:0">
+<section class="hero" style="padding:0">
   <div class="wrap">
-    <h1>Keeping Gippsland's hospitals, schools and businesses <em>comfortable</em> since 1990.</h1>
-    <div class="hero-grid">
-      <div class="hero-img">
-        <img src="assets/moe.jpg" alt="Moe Rail Precinct building with timber louvres">
-        <div class="badge"><span><strong>35</strong>years of<br>local work</span></div>
-        <div class="cap"><b>Moe Rail Precinct</b><span>Chillers, boilers, AHUs &amp; ventilation · $1.1m</span></div>
-      </div>
-      <div class="hero-side">
-        <p>We're a family-owned mechanical services contractor. We design, install, commission and maintain heating, cooling and ventilation systems for builders, councils, health providers and homeowners, with a team of more than twenty locals.</p>
-        <div class="acts">
-          <a class="pill" href="#contact">Start a project <span aria-hidden="true">→</span></a>
-          <a class="pill ghost" href="#maintenance">Book a service</a>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<div class="marquee" aria-label="Builders we've worked with">
-  <div class="t">
-    <span class="lbl">Trusted by</span><span>Kane Constructions</span><span>Thiess</span><span>Ireland Brown Constructions</span><span>BFN Developments</span><span>SJ Higgins</span><span>Becon Constructions</span><span>TS Constructions</span><span>Herbel Constructions</span><span>McCorkell Constructions</span><span>Topic Interiors</span>
-    <span class="lbl">Trusted by</span><span>Kane Constructions</span><span>Thiess</span><span>Ireland Brown Constructions</span><span>BFN Developments</span><span>SJ Higgins</span><span>Becon Constructions</span><span>TS Constructions</span><span>Herbel Constructions</span><span>McCorkell Constructions</span><span>Topic Interiors</span>
-  </div>
-</div>
-
-<section id="services">
-  <div class="wrap">
-    <div class="head">
-      <div><span class="kicker">What we do</span><h2>Three ways we look after a building, <em>for its whole life.</em></h2></div>
-      <p>From the first tender drawing to the hundredth service visit, the same qualified team stays with your system.</p>
-    </div>
-    <div class="svc">
-      <article>
-        <div class="num">i.<small>Builders &amp; government</small></div>
-        <img src="assets/level_37_360_elizabeth_st_016.jpg" alt="Office fit-out with exposed ductwork and city views">
-        <h3>Commercial &amp; tender</h3>
-        <p>Design, supply, installation and commissioning of complete mechanical packages (chillers, boilers, AHUs, VRV systems and ventilation), kept to your construction program.</p>
-        <ul><li>Tender &amp; private works</li><li>NEBB certified commissioning</li><li>Defects liability &amp; O&amp;M manuals</li></ul>
-        <a class="link" href="#work">See commercial projects →</a>
-      </article>
-      <article>
-        <div class="num">ii.<small>Facility managers</small></div>
-        <img src="assets/service-and-maintenance.jpg" alt="Rooftop HVAC plant and ductwork against a blue sky">
-        <h3>Service &amp; maintenance</h3>
-        <p>Preventative maintenance packages (annual, bi-annual or quarterly) that protect your warranty and stop small faults becoming expensive refurbishments.</p>
-        <ul><li>Planned maintenance programs</li><li>Breakdown repair</li><li>Retrofit &amp; replacement</li></ul>
-        <a class="link" href="#maintenance">Explore maintenance →</a>
-      </article>
-      <article>
-        <div class="num">iii.<small>Homes &amp; small business</small></div>
-        <img src="assets/wb-maintenance-team_sml.jpg" alt="Williams &amp; Burns technicians beside a service ute">
-        <h3>Residential</h3>
-        <p>Ducted reverse cycle, split systems and VRF from quality brands. As a Mitsubishi Electric Diamond Dealer, we only install equipment we'd put in our own homes.</p>
-        <ul><li>Ducted &amp; split systems</li><li>Whole-home or single room</li><li>Mitsubishi Electric Diamond Dealer</li></ul>
-        <a class="link" href="#contact">Get a home quote →</a>
-      </article>
-    </div>
-  </div>
-</section>
-
-<section class="story">
-  <div class="wrap">
-    <div class="story-grid">
-      <div class="story-img"><img src="assets/penguin.jpg" alt="Faceted timber ceiling of the Penguin Parade Visitor Centre"></div>
-      <div>
-        <span class="kicker">Project in focus</span>
-        <h2>A new home for the <em>Penguin Parade.</em></h2>
-        <p>The Penguin Parade draws over 600,000 visitors to Phillip Island each year. Its new visitor centre brings together classrooms, an AV theatre, restaurants, retail and staff areas, each with very different comfort needs.</p>
-        <p>We worked with the architect and Kane Constructions from the beginning, installing air handling units zoned to every space, fed with chilled and heated water from a thermal heat pump plant. A Tridium Niagara BMCS ties HVAC, energy monitoring, hydraulic and fire services into one system.</p>
-        <div class="facts">
-          <div><strong>$1.8m</strong><span>Mechanical package</span></div>
-          <div><strong>2×350</strong><span>kWr heat pump plant</span></div>
-          <div><strong>600k+</strong><span>Visitors a year</span></div>
-        </div>
-      </div>
-      <div class="pull">
-        <blockquote>Our professional team of locals installed the primary HVAC air handling unit systems, zoned to the various building spaces.</blockquote>
-        <cite>Darren Burns, Director</cite>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section id="work">
-  <div class="wrap">
-    <div class="head">
-      <div><span class="kicker">Selected work</span><h2>Built for the places <em>our community</em> relies on.</h2></div>
-      <a class="link" href="#work">View the full project list →</a>
-    </div>
-    <div class="work">
-      <figure class="w1"><a href="#work"><div class="ph"><img src="assets/abbey-gardens-aged-care-facility.jpg" alt="Lounge area at Abbey Gardens Aged Care"></div>
-        <figcaption><i>01</i><b>Abbey Gardens Aged Care</b><span>$1.2m</span><em>Hydronic heating, VRV &amp; ventilation · BFN Developments</em></figcaption></a></figure>
-      <figure class="w2"><a href="#work"><div class="ph"><img src="assets/bairnsdale-police-station.jpg" alt="Bairnsdale Police Station exterior"></div>
-        <figcaption><i>02</i><b>Bairnsdale Police Station</b><span>VRF</span><em>Zoned VRF air conditioning for a regional police facility</em></figcaption></a></figure>
-      <figure class="w3"><a href="#work"><div class="ph"><img src="assets/raaf.jpg" alt="PC-21 aircraft over RAAF Base East Sale"></div>
-        <figcaption><i>03</i><b>RAAF Base East Sale</b><span>$6.5m</span><em>Fuel farm, accommodation &amp; training · Kane, Thiess</em></figcaption></a></figure>
-      <figure class="w4"><a href="#work"><div class="ph"><img src="assets/melbourne-central-tower.jpg" alt="Fit-out at Melbourne Central Tower with exposed ductwork"></div>
-        <figcaption><i>04</i><b>Melbourne Central Tower</b><span>$1.0m</span><em>Water-sourced heat pump fan coils with exposed ductwork · Topic Interiors</em></figcaption></a></figure>
-      <figure class="w5"><a href="#work"><div class="ph"><img src="assets/maryvale.jpg" alt="Maryvale Private Hospital"></div>
-        <figcaption><i>05</i><b>Maryvale Private Hospital</b><span>$1.3m</span><em>Health · Intrec Management</em></figcaption></a></figure>
-      <figure class="w6"><a href="#work"><div class="ph"><img src="assets/cfa-leongatha.jpg" alt="Fire trucks in the CFA Leongatha station"></div>
-        <figcaption><i>06</i><b>CFA Leongatha</b><span>$60k</span><em>Emergency services · Considine &amp; Johnson</em></figcaption></a></figure>
-    </div>
-  </div>
-</section>
-
-<section class="people" id="people">
-  <img src="assets/team.jpg" alt="The Williams &amp; Burns team in hi-vis workwear">
-  <div class="over">
-    <div class="wrap row">
-      <h2>Built by locals. <em>Training the next generation.</em></h2>
-      <dl>
-        <div><dt>20+</dt><dd>Employees</dd></div>
-        <div><dt>5</dt><dd>Apprentices</dd></div>
-        <div><dt>10%</dt><dd>Apprentice target</dd></div>
-      </dl>
-    </div>
-  </div>
-</section>
-<div class="wrap">
-  <div class="people-text">
-    <p class="big">Darren Burns and Wayne Williams started the business in 1990. Today it's still Australian and family-owned, and every member of the team lives locally in Gippsland.</p>
     <div>
-      <p>Our installers are qualified mechanical services plumbers and air conditioning &amp; refrigeration mechanics, supported by NEBB certified technicians and commissioning specialists.</p>
-      <p style="margin-top:16px">We take apprentices on every year because we believe young people are the future of the industry. It also means we meet the government's 10% apprentice target on our projects.</p>
-      <p style="margin-top:24px"><a class="link" href="#people">Our safety, quality &amp; environmental policies →</a></p>
+      <div class="sheet mono"><i></i>Sheet 01 / Capability statement</div>
+      <h1>HVAC &amp; mechanical services, <span class="red">delivered to spec.</span></h1>
+      <p class="lede">Design, supply, installation and commissioning of heating, cooling and ventilation systems for builders, government and facility managers across Victoria, backed by planned maintenance for the life of the plant.</p>
+      <div class="cta-row">
+        <a class="btn btn-solid" href="#projects">View project schedule <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 8h12M9 3l5 5-5 5"/></svg></a>
+        <a class="btn btn-line" href="#maintenance">Book maintenance</a>
+      </div>
     </div>
+    <figure>
+      <div class="ticks"><span></span><span></span><span></span><span></span></div>
+      <img src="assets/penguin.jpg" alt="Timber-lined interior of the Penguin Parade Visitor Centre, Phillip Island">
+      <div class="tag"><b>Penguin Parade Visitor Centre</b><small>AHU zoning · 2 × 350 kWr heat pump plant · Tridium BMCS</small></div>
+      <figcaption class="dim mono">Phillip Island Nature Parks · $1.8M</figcaption>
+    </figure>
+  </div>
+</section>
+
+<div class="wrap">
+  <div class="titleblock">
+    <div><span class="mono">Established</span><strong>1990</strong></div>
+    <div><span class="mono">Workforce</span><strong>20+ staff, 5 apprentices</strong></div>
+    <div><span class="mono">Commissioning</span><strong>NEBB certified</strong></div>
+    <div><span class="mono">Refrigerant licence</span><strong>ARC AU29571</strong></div>
+    <div><span class="mono">Residential</span><strong>Mitsubishi Electric Diamond Dealer</strong></div>
   </div>
 </div>
+
+<section id="capability">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="mono">01 / Scope of works</span>
+      <div>
+        <h2>One contractor from tender documents to defects liability and beyond.</h2>
+        <p>Every project is handed over with a defects liability period and a full operations manual, so clients and facility teams are informed from day one.</p>
+      </div>
+    </div>
+    <div class="scope">
+      <div class="row">
+        <span class="n">01</span><h3>Design &amp; construct, tender works</h3>
+        <p>Mechanical packages for builders on public and private projects: chillers, boilers, AHUs, fan coil units, VRV/VRF and ventilation, coordinated to your construction program.</p>
+        <div class="chips"><span>Tender</span><span>D&amp;C</span><span>Commercial</span></div>
+      </div>
+      <div class="row">
+        <span class="n">02</span><h3>Commissioning &amp; balancing</h3>
+        <p>NEBB certified technicians and professionals test, adjust and balance systems so they perform exactly as designed at handover.</p>
+        <div class="chips"><span>NEBB</span><span>BMCS</span><span>Handover</span></div>
+      </div>
+      <div class="row">
+        <span class="n">03</span><h3>Planned preventative maintenance</h3>
+        <p>Quarterly, bi-annual and annual programs that protect warranties, reduce energy use and extend plant life, tailored to your system and budget.</p>
+        <div class="chips"><span>Service</span><span>Compliance</span><span>Reporting</span></div>
+      </div>
+      <div class="row">
+        <span class="n">04</span><h3>Breakdown response &amp; repair</h3>
+        <p>Qualified air conditioning and refrigeration mechanics on the road across Gippsland, with the depth of team to respond during peak season.</p>
+        <div class="chips"><span>Reactive</span><span>Fault finding</span></div>
+      </div>
+      <div class="row">
+        <span class="n">05</span><h3>Retrofit, replacement &amp; upgrades</h3>
+        <p>Plant refurbishments and energy-efficiency upgrades for existing buildings, staged to keep occupied sites running with minimal downtime.</p>
+        <div class="chips"><span>Refurbishment</span><span>Energy</span></div>
+      </div>
+      <div class="row">
+        <span class="n">06</span><h3>Residential heating &amp; cooling</h3>
+        <p>Ducted, split and multi-head systems from quality brands, installed by the same tradespeople who deliver our commercial work.</p>
+        <div class="chips"><span>Ducted</span><span>Split systems</span><span>Diamond Dealer</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="projects" id="projects">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="mono">02 / Project schedule</span>
+      <div>
+        <h2>Proven on hospitals, prisons, defence bases and everything in between.</h2>
+        <p>A selection of mechanical services packages delivered for Victoria's leading builders.</p>
+      </div>
+    </div>
+
+    <div class="feature-grid">
+      <a class="card" href="#projects">
+        <div class="ph"><img src="assets/plaza.jpg" alt="Wonthaggi Plaza shopping centre entrance"></div>
+        <div class="meta"><h3>Wonthaggi Plaza Shopping Centre</h3><span class="val">$2.4M</span><span class="sub">Retail · 24 shops, Coles &amp; Target plant</span></div>
+      </a>
+      <a class="card" href="#projects">
+        <div class="ph"><img src="assets/raaf.jpg" alt="Aircraft on the apron at RAAF Base East Sale"></div>
+        <div class="meta"><h3>RAAF Base East Sale redevelopment</h3><span class="val">$6.5M</span><span class="sub">Defence · Kane Constructions, Thiess · Gas-fired VRV, ventilation</span></div>
+      </a>
+      <a class="card" href="#projects">
+        <div class="ph"><img src="assets/fulham-correctional-centre.jpg" alt="Entrance sign at Fulham Correctional Centre" style="object-position:50% 62%"></div>
+        <div class="meta"><h3>Fulham Correctional Centre</h3><span class="val">$4.4M</span><span class="sub">Justice · Ireland Brown Constructions</span></div>
+      </a>
+    </div>
+
+    <div class="sched-top">
+      <h3>Full schedule</h3>
+      <div class="filters" role="group" aria-label="Filter by sector">
+        <button aria-pressed="true" data-f="all">All</button>
+        <button aria-pressed="false" data-f="health">Health &amp; aged care</button>
+        <button aria-pressed="false" data-f="edu">Education</button>
+        <button aria-pressed="false" data-f="gov">Government &amp; justice</button>
+        <button aria-pressed="false" data-f="com">Commercial</button>
+      </div>
+    </div>
+    <div class="tbl-wrap">
+    <table>
+      <thead><tr><th>Project</th><th>Location</th><th>Sector</th><th>Builder</th><th class="v">Value</th></tr></thead>
+      <tbody id="sched" class="short">
+        <tr data-s="gov"><td>RAAF Base East Sale redevelopment</td><td>East Sale</td><td class="s">Defence</td><td>Kane / Thiess</td><td class="v">$6.50M</td></tr>
+        <tr data-s="gov"><td>Fulham Correctional Centre</td><td>Fulham</td><td class="s">Justice</td><td>Ireland Brown</td><td class="v">$4.40M</td></tr>
+        <tr data-s="gov"><td>Latrobe Creative Precinct</td><td>Traralgon</td><td class="s">Civic</td><td>Becon Constructions</td><td class="v">$2.86M</td></tr>
+        <tr data-s="com"><td>Wonthaggi Plaza Shopping Centre</td><td>Wonthaggi</td><td class="s">Retail</td><td>N/A</td><td class="v">$2.40M</td></tr>
+        <tr data-s="gov"><td>Penguin Parade Visitor Centre</td><td>Phillip Island</td><td class="s">Tourism</td><td>Kane Constructions</td><td class="v">$1.80M</td></tr>
+        <tr data-s="gov"><td>Latrobe Government Hub</td><td>Morwell</td><td class="s">Government</td><td>Castlerock Property</td><td class="v">$1.60M</td></tr>
+        <tr data-s="edu"><td>Newhaven College</td><td>Phillip Island</td><td class="s">Education</td><td>Various</td><td class="v">$1.50M</td></tr>
+        <tr data-s="health"><td>Homestyle Aged Care</td><td>Berwick</td><td class="s">Aged care</td><td>BFN Developments</td><td class="v">$1.30M</td></tr>
+        <tr data-s="health"><td>Maryvale Private Hospital</td><td>Morwell</td><td class="s">Health</td><td>Intrec Management</td><td class="v">$1.30M</td></tr>
+        <tr data-s="com"><td>Bunnings Warragul &amp; specialist shops</td><td>Warragul</td><td class="s">Retail</td><td>H. Troon</td><td class="v">$1.30M</td></tr>
+        <tr data-s="health"><td>Abbey Gardens Aged Care</td><td>Warragul</td><td class="s">Aged care</td><td>BFN Developments</td><td class="v">$1.20M</td></tr>
+        <tr data-s="gov"><td>Moe Rail Precinct</td><td>Moe</td><td class="s">Civic</td><td>Building Engineering</td><td class="v">$1.10M</td></tr>
+        <tr data-s="com"><td>Melbourne Central Tower</td><td>Melbourne</td><td class="s">Commercial</td><td>Topic Interiors</td><td class="v">$1.00M</td></tr>
+        <tr data-s="edu"><td>Bass Coast College, San Remo</td><td>San Remo</td><td class="s">Education</td><td>SJ Higgins</td><td class="v">$1.00M</td></tr>
+        <tr data-s="edu"><td>Bass Coast College, Wonthaggi</td><td>Wonthaggi</td><td class="s">Education</td><td>SJ Higgins</td><td class="v">$1.00M</td></tr>
+        <tr data-s="health"><td>YPARC Centre</td><td>Traralgon</td><td class="s">Health</td><td>McCorkell Constructions</td><td class="v">$0.65M</td></tr>
+        <tr data-s="gov"><td>Warragul Leisure Centre</td><td>Warragul</td><td class="s">Civic</td><td>Kubale Constructions</td><td class="v">$0.60M</td></tr>
+        <tr data-s="health"><td>Rose Lodge Aged Care</td><td>Wonthaggi</td><td class="s">Aged care</td><td>TS Constructions</td><td class="v">$0.50M</td></tr>
+        <tr data-s="gov"><td>Warragul CFA</td><td>Warragul</td><td class="s">Emergency</td><td>Herbel Constructions</td><td class="v">$0.50M</td></tr>
+        <tr data-s="edu"><td>Crest Education STEAM Building</td><td>Gippsland</td><td class="s">Education</td><td>Lamble Builders</td><td class="v">$0.46M</td></tr>
+        <tr data-s="edu"><td>St Paul's Warragul</td><td>Warragul</td><td class="s">Education</td><td>Jeffrey Green</td><td class="v">$0.35M</td></tr>
+      </tbody>
+    </table>
+    </div>
+    <button class="btn btn-line more-btn" id="moreBtn" type="button" style="cursor:pointer;background:none">Show full schedule (21 projects)</button>
+  </div>
+</section>
 
 <section class="maint" id="maintenance">
-  <div class="wrap mgrid">
-    <div>
-      <span class="kicker">Service &amp; maintenance</span>
-      <h2 style="font-size:clamp(38px,4.4vw,64px);margin-top:16px">Peace of mind for the <em>lifetime</em> of your system.</h2>
-      <div class="toggle" role="group" aria-label="Maintenance frequency">
-        <button aria-pressed="false" data-p="0">Annual</button>
-        <button aria-pressed="true" data-p="1">Bi-annual</button>
-        <button aria-pressed="false" data-p="2">Quarterly</button>
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="mono">03 / Service &amp; maintenance</span>
+      <div>
+        <h2>Maintenance programs that protect the investment you've made.</h2>
+        <p>Poorly maintained plant voids manufacturer warranties and shortens system life. Our qualified technicians keep it compliant, efficient and running, especially in peak season.</p>
       </div>
-      <div class="plan-out">
-        <h3 id="pT">Twice a year</h3>
-        <p id="pD">A visit before summer and before winter, ideal for schools, offices and clubs that rely on both heating and cooling.</p>
-      </div>
-      <div class="warn"><b>Something's not working?</b><a href="tel:0356787463">Call (03) 5678 7463 →</a></div>
     </div>
-    <div>
-      <p style="color:var(--ink-2);margin-bottom:12px">Every visit includes:</p>
-      <ul class="checks">
-        <li><i>01</i>Air filter cleaning</li>
-        <li><i>02</i>Fan checks</li>
-        <li><i>03</i>Duct checks</li>
-        <li><i>04</i>Electrical checks</li>
-        <li><i>05</i>Mechanical checks</li>
-        <li><i>06</i>Preventative maintenance</li>
-      </ul>
-      <p style="color:var(--muted);font-size:15px;margin-top:28px">Without regular servicing you may void your manufacturer's warranty and shorten the life of your system. Packages are tailored to your system and budget.</p>
+    <div class="plans">
+      <div class="plan">
+        <div class="freq x">Annual</div>
+        <div class="visits">1 scheduled visit / year</div>
+        <p>Light commercial sites, offices and homes with modest run hours.</p>
+        <ul><li>Air filter cleaning</li><li>Fan &amp; duct checks</li><li>Electrical checks</li><li>Mechanical checks</li></ul>
+      </div>
+      <div class="plan hi">
+        <div class="freq x">Bi-annual</div>
+        <div class="visits">2 visits / year: pre-summer &amp; pre-winter</div>
+        <p>Schools, clubs and commercial buildings that rely on both heating and cooling.</p>
+        <ul><li>Everything in Annual</li><li>Seasonal changeover</li><li>Performance check</li><li>Service report</li></ul>
+      </div>
+      <div class="plan">
+        <div class="freq x">Quarterly</div>
+        <div class="visits">4 visits / year</div>
+        <p>Hospitals, aged care, retail centres and critical plant that can't afford downtime.</p>
+        <ul><li>Everything in Bi-annual</li><li>Preventative maintenance checks</li><li>Asset condition reporting</li><li>Priority breakdown response</li></ul>
+      </div>
+    </div>
+    <div class="breakdown">
+      <strong>System down? Talk to a technician now.</strong>
+      <a href="tel:0356787463">(03) 5678 7463</a>
     </div>
   </div>
 </section>
 
-<section class="tst">
+<section id="about" style="padding-bottom:0">
   <div class="wrap">
-    <span class="kicker">Kind words</span>
-    <div class="slides">
-      <div class="s on">
-        <blockquote>“They always operated in a professional manner, were active to engage with the consulting team in resolving issues as they arose, and kept to our program of works.”</blockquote>
-        <cite><b>Ned Ireland</b> <span>· Ireland Brown Constructions, Fulham Correctional Centre ($4.1m)</span></cite>
-      </div>
-      <div class="s">
-        <blockquote>“The most reliable of contractors. Even a callout at 6.30pm on Christmas Eve has been undertaken with good grace and willingness.”</blockquote>
-        <cite><b>Joy</b> <span>· Wonthaggi Plaza</span></cite>
-      </div>
-      <div class="s">
-        <blockquote>“To Matt, for a dedicated, methodical and exemplary approach to everything that has been done.”</blockquote>
-        <cite><b>Nicholas Pigott</b> <span>· Site Manager, Renascent</span></cite>
+    <div class="sec-head">
+      <span class="mono">04 / Who we are</span>
+      <div>
+        <h2>Local people, regional jobs, metro capability.</h2>
+        <p>Founded in 1990 as a partnership between Darren Burns and Wayne Williams, we're an Australian, family-owned business based in Archies Creek. Our installers are qualified mechanical services plumbers and refrigeration mechanics, and we meet the government target of 10% apprentices on our projects.</p>
       </div>
     </div>
-    <div class="dots" role="group" aria-label="Choose testimonial">
-      <button aria-current="true" aria-label="Testimonial 1"></button><button aria-label="Testimonial 2"></button><button aria-label="Testimonial 3"></button>
+    <figure class="team">
+      <img src="assets/team.jpg" alt="The Williams &amp; Burns team in hi-vis in front of service vehicles">
+      <div class="facts">
+        <div><strong>35+</strong><span>Years in business</span></div>
+        <div><strong>20+</strong><span>Local employees</span></div>
+        <div><strong>5</strong><span>Apprentices in training</span></div>
+        <div><strong>10%</strong><span>Apprentice target met</span></div>
+      </div>
+    </figure>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="quotes">
+      <div class="q">
+        <blockquote>The mechanical systems carried negligible defects, which is a credit to their management structure, the project team and how they executed the works.</blockquote>
+        <cite><b>Ned Ireland</b><span>Commercial builder · Justice sector project</span></cite>
+      </div>
+      <div class="q small stack">
+        <div>
+          <blockquote>Even a callout at 6.30pm on Christmas Eve has been undertaken with good grace and willingness.</blockquote>
+          <cite><b>Joy</b><span>Retail centre management · 5½ years of service</span></cite>
+        </div>
+        <div>
+          <blockquote>Handed over on time, with no serious accidents and only few defects.</blockquote>
+          <cite><b>Nicholas Pigott</b><span>Site Manager · Commercial construction</span></cite>
+        </div>
+      </div>
+    </div>
+    <div class="awards">
+      <span class="mono">Recognition &amp; accreditation</span>
+      <div><img src="assets/certifications.jpg" alt="NEBB certified and ARC AU29571 marks"><span><b>NEBB &amp; ARC</b><small>Certified · AU29571</small></span></div>
+      <div><span><b>Victorian Subcontractor MVP 2015</b><small>Kane Constructions · RAAF Base Sale</small></span></div>
+      <div><span><b>Certificate of appreciation</b><small>TS Constructions · San Remo, 2014</small></span></div>
     </div>
   </div>
 </section>
 
-<section class="areas" id="areas">
+<section class="coverage" id="areas">
   <div class="wrap">
-    <div class="head">
-      <div><span class="kicker">Where we work</span><h2>Local to <em>Gippsland</em>, working right across Victoria.</h2></div>
-      <p>Find heating, cooling and maintenance services near you. Every town has its own page with local projects and contacts.</p>
+    <div class="sec-head">
+      <span class="mono">05 / Service area</span>
+      <div>
+        <h2>Based in Archies Creek. On site across Gippsland and Melbourne.</h2>
+        <p>Each location links to a dedicated local page with nearby projects, response times and contact details.</p>
+      </div>
     </div>
-    <div class="regions">
-      <div class="region"><h3>Bass Coast</h3><ul><li><a href="#areas">Wonthaggi</a></li><li><a href="#areas">Phillip Island</a></li><li><a href="#areas">San Remo</a></li><li><a href="#areas">Inverloch</a></li></ul></div>
-      <div class="region"><h3>South Gippsland</h3><ul><li><a href="#areas">Leongatha</a></li><li><a href="#areas">Korumburra</a></li><li><a href="#areas">Foster</a></li></ul></div>
-      <div class="region"><h3>Baw Baw</h3><ul><li><a href="#areas">Warragul</a></li><li><a href="#areas">Drouin</a></li></ul></div>
-      <div class="region"><h3>Latrobe Valley</h3><ul><li><a href="#areas">Traralgon</a></li><li><a href="#areas">Morwell</a></li><li><a href="#areas">Moe</a></li></ul></div>
-      <div class="region"><h3>Wellington &amp; East</h3><ul><li><a href="#areas">Sale</a></li><li><a href="#areas">Bairnsdale</a></li></ul></div>
-      <div class="region"><h3>Melbourne</h3><ul><li><a href="#areas">Berwick</a></li><li><a href="#areas">South East</a></li><li><a href="#areas">CBD</a></li></ul></div>
+    <div class="cov">
+      <div class="cov-map">
+<svg viewBox="0 0 588 363" fill="none" role="img" aria-label="Service area map of Gippsland and south-east Melbourne">
+<defs><pattern id="g" width="22" height="22" patternUnits="userSpaceOnUse"><path d="M22 0H0V22" stroke="#e3e7ee"/></pattern><pattern id="sea" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 0V6" stroke="#c9d6ea" stroke-width="1"/></pattern></defs>
+<rect width="588" height="363" fill="#eef2f8"/><rect width="588" height="363" fill="url(#sea)"/>
+<path d="M0.0 0.0 L587.2 0.0 L587.2 81.4 L590.6 74.8 L564.7 83.6 L530.2 116.6 L492.2 145.2 L455.9 182.6 L419.7 215.6 L392.0 237.6 L369.6 246.4 L345.4 253.0 L328.1 253.0 L328.1 270.6 L331.6 292.6 L328.1 319.0 L316.0 347.6 L302.2 330.0 L288.4 303.6 L285.0 286.0 L262.5 286.0 L236.6 299.2 L229.7 275.0 L215.9 253.0 L207.2 242.0 L200.3 238.7 L184.8 246.4 L172.7 235.4 L160.6 221.1 L141.6 213.4 L146.8 202.4 L152.0 189.2 L158.9 165.0 L150.2 154.0 L143.3 145.2 L126.1 143.0 L110.5 165.0 L105.3 184.8 L86.4 193.6 L81.2 204.6 L58.7 206.8 L38.0 191.4 L17.3 167.2 L32.8 173.8 L46.6 180.4 L60.4 178.2 L70.8 171.6 L79.4 158.4 L88.1 143.0 L98.4 129.8 L92.4 101.2 L79.4 88.0 L76.0 79.2 L73.4 69.3 L65.6 63.8 L60.4 69.3 L48.4 70.4 L36.3 81.4 L25.9 92.4 L8.6 103.4 L0.0 110.0 Z" fill="#fff"/><path d="M0.0 0.0 L587.2 0.0 L587.2 81.4 L590.6 74.8 L564.7 83.6 L530.2 116.6 L492.2 145.2 L455.9 182.6 L419.7 215.6 L392.0 237.6 L369.6 246.4 L345.4 253.0 L328.1 253.0 L328.1 270.6 L331.6 292.6 L328.1 319.0 L316.0 347.6 L302.2 330.0 L288.4 303.6 L285.0 286.0 L262.5 286.0 L236.6 299.2 L229.7 275.0 L215.9 253.0 L207.2 242.0 L200.3 238.7 L184.8 246.4 L172.7 235.4 L160.6 221.1 L141.6 213.4 L146.8 202.4 L152.0 189.2 L158.9 165.0 L150.2 154.0 L143.3 145.2 L126.1 143.0 L110.5 165.0 L105.3 184.8 L86.4 193.6 L81.2 204.6 L58.7 206.8 L38.0 191.4 L17.3 167.2 L32.8 173.8 L46.6 180.4 L60.4 178.2 L70.8 171.6 L79.4 158.4 L88.1 143.0 L98.4 129.8 L92.4 101.2 L79.4 88.0 L76.0 79.2 L73.4 69.3 L65.6 63.8 L60.4 69.3 L48.4 70.4 L36.3 81.4 L25.9 92.4 L8.6 103.4 L0.0 110.0 Z" fill="url(#g)"/>
+<path d="M0.0 125.4 L17.3 123.2 L27.6 129.8 L29.4 136.4 L19.9 158.4 L10.4 162.8 L0.0 160.6 Z" fill="#fff"/><path d="M0.0 125.4 L17.3 123.2 L27.6 129.8 L29.4 136.4 L19.9 158.4 L10.4 162.8 L0.0 160.6 Z" fill="url(#g)" stroke="#0f1b33" stroke-width="1" stroke-linejoin="round"/>
+<path d="M96.7 213.4 L107.1 202.4 L119.2 198.0 L129.5 200.2 L139.9 211.2 L141.6 224.4 L129.5 220.0 L112.3 215.6 Z" fill="#fff"/><path d="M96.7 213.4 L107.1 202.4 L119.2 198.0 L129.5 200.2 L139.9 211.2 L141.6 224.4 L129.5 220.0 L112.3 215.6 Z" fill="url(#g)" stroke="#0f1b33" stroke-width="1" stroke-linejoin="round"/>
+<path d="M131.3 162.8 L141.6 165.0 L148.5 171.6 L150.2 180.4 L145.1 189.2 L136.4 191.4 L127.8 187.0 L122.6 178.2 L124.3 169.4 Z" fill="#fff"/><path d="M131.3 162.8 L141.6 165.0 L148.5 171.6 L150.2 180.4 L145.1 189.2 L136.4 191.4 L127.8 187.0 L122.6 178.2 L124.3 169.4 Z" fill="url(#g)" stroke="#0f1b33" stroke-width="1" stroke-linejoin="round"/>
+<path d="M587.2 81.4 L590.6 74.8 L564.7 83.6 L530.2 116.6 L492.2 145.2 L455.9 182.6 L419.7 215.6 L392.0 237.6 L369.6 246.4 L345.4 253.0 L328.1 253.0 L328.1 270.6 L331.6 292.6 L328.1 319.0 L316.0 347.6 L302.2 330.0 L288.4 303.6 L285.0 286.0 L262.5 286.0 L236.6 299.2 L229.7 275.0 L215.9 253.0 L207.2 242.0 L200.3 238.7 L184.8 246.4 L172.7 235.4 L160.6 221.1 L141.6 213.4 L146.8 202.4 L152.0 189.2 L158.9 165.0 L150.2 154.0 L143.3 145.2 L126.1 143.0 L110.5 165.0 L105.3 184.8 L86.4 193.6 L81.2 204.6 L58.7 206.8 L38.0 191.4 L17.3 167.2 L32.8 173.8 L46.6 180.4 L60.4 178.2 L70.8 171.6 L79.4 158.4 L88.1 143.0 L98.4 129.8 L92.4 101.2 L79.4 88.0 L76.0 79.2 L73.4 69.3 L65.6 63.8 L60.4 69.3 L48.4 70.4 L36.3 81.4 L25.9 92.4 L8.6 103.4 L0.0 110.0" stroke="#0f1b33" stroke-width="1" stroke-linejoin="round"/>
+<path d="M464.6 112.2 L488.7 112.2 L500.8 121.0 L526.7 103.4 L547.5 83.6 L573.4 72.6 L576.8 79.2 L552.6 90.2 L521.6 110.0 L500.8 127.6 L480.1 136.4 L461.1 125.4 Z" fill="#eef2f8" stroke="#0f1b33" stroke-width=".8"/>
+<path d="M71.3 58.1 L95.0 81.4 L114.0 96.8 L138.2 106.7 L181.3 116.6 L238.3 134.2 L295.3 137.5 L318.6 150.7 L343.7 141.9 L435.2 121.0 L483.6 88.0 L528.5 61.6" stroke="#1f4e9c" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M114.0 96.8 L146.8 145.2 L174.4 171.6 L219.3 193.6 L241.3 203.7" stroke="#1f4e9c" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M174.4 171.6 L169.2 189.2 L155.4 215.6 L164.1 222.2 L179.6 232.1" stroke="#1f4e9c" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M141.6 213.4 L155.4 215.6" stroke="#1f4e9c" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<g font-family="IBM Plex Mono,monospace" font-size="9.5" fill="#5b6578" letter-spacing=".6">
+<text x="230" y="330" text-anchor="middle" fill="#7f8ca3" font-style="italic" font-size="9">BASS STRAIT</text>
+<text x="95" y="130" text-anchor="middle" fill="#7f8ca3" font-style="italic" font-size="9">PORT PHILLIP</text>
+<text x="380" y="330" text-anchor="middle" fill="#7f8ca3" font-style="italic" font-size="9">WILSONS PROM.</text>
+<text x="505" y="150" text-anchor="middle" fill="#7f8ca3" font-style="italic" font-size="9">GIPPSLAND LAKES</text>
+<rect x="473.6" y="82.0" width="20" height="12" fill="#fff" stroke="#1f4e9c"/><text x="483.6" y="91.0" font-size="8" fill="#1f4e9c" font-weight="600" text-anchor="middle">M1</text>
+<circle cx="71.3" cy="58.1" r="3.2" fill="#0f1b33" stroke="#fff" stroke-width="1.2"/>
+<text x="78.3" y="61.6" text-anchor="start">MELBOURNE</text>
+<circle cx="138.2" cy="106.7" r="3.2" fill="#0f1b33" stroke="#fff" stroke-width="1.2"/>
+<text x="150" y="99" text-anchor="start">BERWICK</text>
+<circle cx="119.2" cy="200.2" r="3.2" fill="#0f1b33" stroke="#fff" stroke-width="1.2"/>
+<text x="112" y="238" text-anchor="middle">PHILLIP IS.</text>
+<circle cx="179.6" cy="232.1" r="3.2" fill="#0f1b33" stroke="#fff" stroke-width="1.2"/>
+<text x="196" y="226" text-anchor="start" paint-order="stroke" stroke="#fff" stroke-width="3">WONTHAGGI</text>
+<circle cx="219.3" cy="193.6" r="3.2" fill="#0f1b33" stroke="#fff" stroke-width="1.2"/>
+<text x="226.3" y="195.1" text-anchor="start">KORUMBURRA</text>
+<circle cx="241.3" cy="203.7" r="3.2" fill="#0f1b33" stroke="#fff" stroke-width="1.2"/>
+<text x="248.3" y="215.2" text-anchor="start">LEONGATHA</text>
+<circle cx="238.3" cy="134.2" r="3.2" fill="#0f1b33" stroke="#fff" stroke-width="1.2"/>
+<text x="231.3" y="149.7" text-anchor="end">WARRAGUL</text>
+<circle cx="295.3" cy="137.5" r="3.2" fill="#0f1b33" stroke="#fff" stroke-width="1.2"/>
+<text x="284" y="129" text-anchor="end">MOE</text>
+<circle cx="318.6" cy="150.7" r="3.2" fill="#0f1b33" stroke="#fff" stroke-width="1.2"/>
+<text x="318.6" y="168" text-anchor="middle">MORWELL</text>
+<circle cx="343.7" cy="141.9" r="3.2" fill="#0f1b33" stroke="#fff" stroke-width="1.2"/>
+<text x="352" y="130" text-anchor="middle">TRARALGON</text>
+<circle cx="435.2" cy="121.0" r="3.2" fill="#0f1b33" stroke="#fff" stroke-width="1.2"/>
+<text x="428.2" y="116.5" text-anchor="end">SALE</text>
+<circle cx="528.5" cy="61.6" r="3.2" fill="#0f1b33" stroke="#fff" stroke-width="1.2"/>
+<text x="521.5" y="57.1" text-anchor="end">BAIRNSDALE</text>
+<circle cx="181.3" cy="222.2" r="10" stroke="#d7192a" stroke-width="1.5" fill="#fff"/><circle cx="181.3" cy="222.2" r="4.5" fill="#d7192a"/>
+<path d="M181.3 233V262" stroke="#d7192a" stroke-width="1"/><text x="181.3" y="274" fill="#d7192a" font-weight="600" text-anchor="middle" paint-order="stroke" stroke="#eef2f8" stroke-width="3">ARCHIES CREEK HQ</text>
+</g>
+<g transform="translate(470 330)" font-family="IBM Plex Mono,monospace" font-size="8.5" fill="#5b6578"><path d="M0 0H99.1 M0 -4V4 M99.1 -4V4 M49.5 -2V2" stroke="#0f1b33"/><text x="0" y="16">0</text><text x="99.1" y="16" text-anchor="end">50 KM</text></g>
+<g transform="translate(560 26)" font-family="IBM Plex Mono,monospace" font-size="9" fill="#0f1b33"><path d="M0 -14L5 4L0 0L-5 4Z" fill="#0f1b33"/><text y="17" text-anchor="middle">N</text></g>
+</svg>
+      </div>
+      <div class="towns">
+        <a href="#areas"><span>Wonthaggi</span><small>Bass Coast</small></a>
+        <a href="#areas"><span>Phillip Island</span><small>Bass Coast</small></a>
+        <a href="#areas"><span>Leongatha</span><small>South Gippsland</small></a>
+        <a href="#areas"><span>Korumburra</span><small>South Gippsland</small></a>
+        <a href="#areas"><span>Warragul</span><small>Baw Baw</small></a>
+        <a href="#areas"><span>Moe</span><small>Latrobe Valley</small></a>
+        <a href="#areas"><span>Morwell</span><small>Latrobe Valley</small></a>
+        <a href="#areas"><span>Traralgon</span><small>Latrobe Valley</small></a>
+        <a href="#areas"><span>Sale</span><small>Wellington</small></a>
+        <a href="#areas"><span>Bairnsdale</span><small>East Gippsland</small></a>
+        <a href="#areas"><span>Berwick</span><small>South East Melbourne</small></a>
+        <a href="#areas"><span>Melbourne CBD</span><small>Metro</small></a>
+      </div>
     </div>
-    <div class="hq"><img src="assets/wb-mark.svg" alt=""><span>Head office: 92 Archies Creek Road, Archies Creek VIC 3995</span></div>
   </div>
 </section>
 
 <section class="contact" id="contact">
-  <div class="wrap cgrid">
-    <div>
-      <span class="kicker">Get in touch</span>
-      <h2 style="margin-top:16px">Let's talk about <em>your building.</em></h2>
-      <div class="cdet">
-        <a href="tel:0356787463">(03) 5678 7463</a>
-        <a href="mailto:info@williamsandburns.com.au">info@williamsandburns.com.au</a>
-        <span>92 Archies Creek Road, Archies Creek VIC 3995</span>
-      </div>
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="mono">06 / Enquiries</span>
+      <div><h2>Tendering a project or need a service? Let's talk.</h2></div>
     </div>
-    <form onsubmit="event.preventDefault();this.querySelector('button').textContent='Thank you, we\'ll be in touch soon';">
-      <div class="two">
-        <div><label for="b-n">Your name</label><input id="b-n" required></div>
-        <div><label for="b-p">Phone</label><input id="b-p" type="tel"></div>
+    <div class="ct">
+      <div class="ct-l">
+        <dl>
+          <div><dt>Phone</dt><dd><a href="tel:0356787463">(03) 5678 7463</a></dd></div>
+          <div><dt>Email</dt><dd><a href="mailto:info@williamsandburns.com.au">info@williamsandburns.com.au</a></dd></div>
+          <div><dt>Office</dt><dd>92 Archies Creek Road<br>Archies Creek VIC 3995</dd></div>
+        </dl>
+        <a class="btn btn-line" href="#contact" style="align-self:start">Download capability statement (PDF)</a>
       </div>
-      <div><label for="b-e">Email</label><input id="b-e" type="email" required></div>
-      <div><label for="b-t">I'm enquiring about</label>
-        <select id="b-t"><option>A commercial or tender project</option><option>Service &amp; maintenance</option><option>A breakdown</option><option>Heating &amp; cooling for my home</option></select></div>
-      <div><label for="b-m">Tell us about it</label><textarea id="b-m"></textarea></div>
-      <button class="pill" type="submit">Send enquiry →</button>
-    </form>
+      <form onsubmit="event.preventDefault();this.querySelector('button').textContent='Thanks, we\'ll be in touch';">
+        <div class="f full"><label>Enquiry type</label>
+          <div class="seg">
+            <label><input type="radio" name="t" checked>Tender / project</label>
+            <label><input type="radio" name="t">Maintenance</label>
+            <label><input type="radio" name="t">Breakdown</label>
+            <label><input type="radio" name="t">Residential</label>
+          </div>
+        </div>
+        <div class="f"><label for="a-n">Name</label><input id="a-n" required></div>
+        <div class="f"><label for="a-c">Company</label><input id="a-c"></div>
+        <div class="f"><label for="a-e">Email</label><input id="a-e" type="email" required></div>
+        <div class="f"><label for="a-p">Phone</label><input id="a-p" type="tel"></div>
+        <div class="f full"><label for="a-m">Project description / enquiry</label><textarea id="a-m"></textarea></div>
+        <div class="f full"><button class="btn btn-solid" type="submit" style="cursor:pointer;justify-self:start;align-self:start">Send enquiry</button></div>
+      </form>
+    </div>
   </div>
 </section>
 </main>
 
 <footer>
   <div class="wrap">
-    <div class="fgrid">
-      <div><div class="sig">Williams <em>&amp;</em> Burns</div><p style="margin-top:18px;max-width:300px">Mechanical services &amp; air conditioning contractors. Australian, family-owned, Gippsland-based since 1990.</p></div>
-      <div><h4>Services</h4><ul><li><a href="#services">Commercial &amp; tender</a></li><li><a href="#maintenance">Service &amp; maintenance</a></li><li><a href="#services">Residential</a></li></ul></div>
-      <div><h4>About</h4><ul><li><a href="#people">Our story</a></li><li><a href="#work">Projects</a></li><li><a href="#people">Policies</a></li><li><a href="#areas">Service areas</a></li></ul></div>
-      <div><h4>Contact</h4><ul><li><a href="tel:0356787463">(03) 5678 7463</a></li><li>Fax (03) 5678 7019</li><li><a href="mailto:info@williamsandburns.com.au">Email us</a></li></ul></div>
+    <div class="ft">
+      <div><div class="bigname">Williams<br>&amp; Burns</div><p style="margin-top:16px;max-width:280px">Mechanical services and air conditioning contractors. Australian, family-owned since 1990.</p></div>
+      <div><h4>Services</h4><ul><li><a href="#capability">Commercial &amp; tender</a></li><li><a href="#maintenance">Service &amp; maintenance</a></li><li><a href="#capability">Commissioning</a></li><li><a href="#capability">Residential</a></li></ul></div>
+      <div><h4>Company</h4><ul><li><a href="#about">About us</a></li><li><a href="#projects">Projects</a></li><li><a href="#about">Our policies</a></li><li><a href="#about">Testimonials</a></li></ul></div>
+      <div><h4>Contact</h4><ul><li><a href="tel:0356787463">(03) 5678 7463</a></li><li>Fax (03) 5678 7019</li><li><a href="mailto:info@williamsandburns.com.au">info@williamsandburns.com.au</a></li><li>92 Archies Creek Rd, Archies Creek VIC 3995</li></ul></div>
     </div>
-    <div class="legal"><span>© Williams &amp; Burns Contracting Pty Ltd 2026</span><span>NEBB certified · ARC AU29571 · Mitsubishi Electric Diamond Dealer</span></div>
+    <div class="legal mono"><span>© Williams &amp; Burns Contracting Pty Ltd 2026</span><span>ARC AU29571</span></div>
   </div>
 </footer>
 
 <script>
-(function(){
-  var plans=[
-    ['Once a year','A single annual service, suited to light commercial sites, offices and homes with modest run hours.'],
-    ['Twice a year','A visit before summer and before winter, ideal for schools, offices and clubs that rely on both heating and cooling.'],
-    ['Every quarter','Four visits a year for hospitals, aged care, retail centres and critical plant that simply can\'t afford downtime.']
-  ];
-  var btns=document.querySelectorAll('.toggle button');
-  btns.forEach(function(b){b.addEventListener('click',function(){
-    btns.forEach(function(x){x.setAttribute('aria-pressed',x===b)});
-    var p=plans[b.dataset.p];document.getElementById('pT').textContent=p[0];document.getElementById('pD').textContent=p[1];
-  })});
-  var slides=document.querySelectorAll('.tst .s'),dots=document.querySelectorAll('.dots button'),i=0,timer;
-  function go(n){i=n;slides.forEach(function(s,k){s.classList.toggle('on',k===n)});dots.forEach(function(d,k){d.setAttribute('aria-current',k===n)})}
-  function auto(){clearInterval(timer);timer=setInterval(function(){go((i+1)%slides.length)},7000)}
-  dots.forEach(function(d,k){d.addEventListener('click',function(){go(k);auto()})});
-  auto();
-})();
+document.querySelectorAll('.filters button').forEach(function(b){
+  b.addEventListener('click',function(){
+    document.querySelectorAll('.filters button').forEach(function(x){x.setAttribute('aria-pressed',x===b)});
+    var f=b.dataset.f;
+    document.querySelectorAll('#sched tr').forEach(function(r){r.classList.toggle('hide',f!=='all'&&r.dataset.s!==f)});
+  });
+});
+document.querySelectorAll('#sched tr').forEach(function(r,i){if(i>=8)r.classList.add('more')});
+document.getElementById('moreBtn').addEventListener('click',function(){
+  var t=document.getElementById('sched');t.classList.toggle('short');
+  this.textContent=t.classList.contains('short')?'Show full schedule (21 projects)':'Show fewer';
+});
 </script>
 <script>document.querySelectorAll('.mnav a').forEach(function(a){a.addEventListener('click',function(){a.closest('details').removeAttribute('open')})});</script>
 <script src="switcher.js"></script>

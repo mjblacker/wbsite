@@ -1,10 +1,10 @@
 /* Concept switcher: shared bar fixed to the bottom of every concept page. */
 (function () {
   var concepts = [
-    { file: 'concept-a.html', key: 'A', name: 'Schedule', note: 'Technical, spec-sheet precision' },
-    { file: 'concept-b.html', key: 'B', name: 'Gippsland Made', note: 'Warm editorial, people-first' },
-    { file: 'concept-c.html', key: 'C', name: 'Airflow', note: 'Bold, modern, service-led' },
-    { file: 'concept-d.html', key: 'D', name: 'Blue Sky', note: 'Bright, photo-led, audience-first' }
+    { file: 'concept-a.html', key: 'A', name: 'Blue Sky', note: 'Bright, photo-led, audience-first' },
+    { file: 'concept-b.html', key: 'B', name: 'Schedule', note: 'Technical, spec-sheet precision' },
+    { file: 'concept-c.html', key: 'C', name: 'Gippsland Made', note: 'Warm editorial, people-first' },
+    { file: 'concept-d.html', key: 'D', name: 'Airflow', note: 'Bold, modern, service-led' }
   ];
   var here = location.pathname.split('/').pop() || 'index.html';
 
